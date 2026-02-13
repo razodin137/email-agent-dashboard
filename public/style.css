@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&display=swap');
+
+body {
+    font-family: 'Lexend', sans-serif;
+}
+
+.shadow-hard {
+    box-shadow: 4px 4px 0px 0px #000000;
+}
+
+.shadow-hard-md {
+    box-shadow: 6px 6px 0px 0px #000000;
+}
+
+.shadow-hard-lg {
+    box-shadow: 8px 8px 0px 0px #000000;
+}
+
+.shadow-hard-sm {
+    box-shadow: 2px 2px 0px 0px #000000;
+}
+
+.shadow-hard-xs {
+    box-shadow: 1px 1px 0px 0px #000000;
+}
