@@ -1,7 +1,52 @@
 <!DOCTYPE html>
-<html>
-<head><meta charset="utf-8"><title>Coming soon</title></head>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Email Agent Dashboard</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    max-width: 46rem;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    line-height: 1.65;
+  }
+  a { color: #0969da; }
+  @media (prefers-color-scheme: dark) { a { color: #4493f8; } }
+  pre {
+    background: #f6f8fa; border-radius: 6px; padding: 1rem;
+    overflow-x: auto; font-size: 0.875rem;
+  }
+  @media (prefers-color-scheme: dark) { pre { background: #151b23; } }
+  code { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; }
+  table { border-collapse: collapse; }
+  th, td { border: 1px solid #d0d7de; padding: 0.375rem 0.75rem; }
+  th { background: #f6f8fa; }
+  @media (prefers-color-scheme: dark) { th, td { border-color: #3d444d; } th { background: #151b23; } }
+  h1, h2 { border-bottom: 1px solid #d0d7de; padding-bottom: 0.3em; }
+  @media (prefers-color-scheme: dark) { h1, h2 { border-color: #3d444d; } }
+</style>
+</head>
 <body>
-<h1>This page does not have an index.html set up yet!</h1>
+<h1>Email Agent Dashboard</h1>
+<p>A self-contained email-agent SaaS dashboard: an Express server with SQLite storage, session auth, and a bundled static frontend.</p>
+<p><strong>Repository:</strong> <a href="https://github.com/mvvk-space/email-agent-dashboard">mvvk-space/email-agent-dashboard</a></p>
+<h2>What&#39;s here</h2>
+<ul>
+<li><code>server.js</code> — Express 5 app: session auth (cookie-session + bcrypt), user seeding, dashboard API</li>
+<li><code>db.js</code> — better-sqlite3 database setup and schema (<code>email_agent.db</code>)</li>
+<li><code>public/</code> — the frontend: <code>index.html</code> dashboard shell, <code>client-dash.js</code> (bundled app), styles</li>
+<li><code>test_db_logic.js</code> — DB logic tests</li>
+<li><code>package.json</code> — deps: express 5, better-sqlite3, cookie-session, bcryptjs</li>
+</ul>
+<h2>Running it</h2>
+<pre><code class="language-sh">npm install
+npm start        # node server.js — listens on :3000
+npm run dev      # node --watch server.js
+</code></pre>
+<p>The server seeds an admin user on first boot (see <code>server.js</code> for credentials) and serves the dashboard from <code>public/</code>.</p>
+
 </body>
 </html>
